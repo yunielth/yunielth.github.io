@@ -21,7 +21,9 @@
   .contact a { color: inherit; text-decoration: none; }
   h2 { font: 700 10.5pt "Space Grotesk", Arial, sans-serif; text-transform: uppercase; letter-spacing: .06em; color: #1d5fd6; margin: 14px 0 6px; padding-bottom: 3px; border-bottom: 1px solid #dfe3e8; }
   p { margin: 0 0 6px; }
-  .job { margin-bottom: 10px; break-inside: avoid-page; }
+  .job { margin-bottom: 10px; }
+  .job-head, .company, h2 { break-after: avoid-page; }
+  .job li, .tech { break-inside: avoid-page; }
   .job-head { display: flex; justify-content: space-between; gap: 12px; }
   .job-head strong { font-size: 10.5pt; }
   .job-head > span { color: #4a505a; font-size: 9pt; white-space: nowrap; }
@@ -48,17 +50,18 @@
 </header>
 
 <h2><span class="es">Perfil profesional</span><span class="en">Professional summary</span></h2>
-<p class="es">Desarrollador .NET senior e Ingeniero Informático, con Máster en Informática Aplicada y más de 18 años de experiencia desarrollando software en producción. Desde 2013 en Educaweb, trabajando en todas las capas de una plataforma web de formación con presencia en España, Italia y México: aplicación pública, APIs REST, integraciones con CRM, procesos ETL, búsqueda con Elasticsearch, integración continua y despliegue. Especializado en C#, .NET, ASP.NET Core y SQL Server, y en la modernización de sistemas heredados de .NET Framework a .NET 10. Uso asistentes de IA en el desarrollo con revisión técnica y pruebas.</p>
-<p class="en">Senior .NET developer and Computer Engineer, with a Master's in Applied Computing and 18+ years of experience building production software. At Educaweb since 2013, working across every layer of an education web platform operating in Spain, Italy and Mexico: public website, REST APIs, CRM integrations, ETL processes, Elasticsearch search, continuous integration and deployment. Specialised in C#, .NET, ASP.NET Core and SQL Server, and in modernising legacy systems from .NET Framework to .NET 10. I use AI assistants in development, backed by technical review and tests.</p>
+<p class="es">Desarrollador .NET senior e Ingeniero Informático, con Máster en Informática Aplicada y más de 18 años de experiencia desarrollando software en producción. Desde 2013 en Educaweb, trabajando en todas las capas de una plataforma web de formación con presencia en España, Italia y México: aplicación pública, APIs REST, integraciones con CRM, procesos ETL, búsqueda con Elasticsearch, integración continua y despliegue. Especializado en C#, .NET, ASP.NET Core y SQL Server, y en la modernización de sistemas heredados de .NET Framework a .NET 10, aplicando principios SOLID, arquitectura por capas y patrones de diseño. Uso asistentes de IA en el desarrollo con revisión técnica y pruebas.</p>
+<p class="en">Senior .NET developer and Computer Engineer, with a Master's in Applied Computing and 18+ years of experience building production software. At Educaweb since 2013, working across every layer of an education web platform operating in Spain, Italy and Mexico: public website, REST APIs, CRM integrations, ETL processes, Elasticsearch search, continuous integration and deployment. Specialised in C#, .NET, ASP.NET Core and SQL Server, and in modernising legacy systems from .NET Framework to .NET 10, applying SOLID principles, layered architecture and design patterns. I use AI assistants in development, backed by technical review and tests.</p>
 
 <h2><span class="es">Competencias técnicas</span><span class="en">Technical skills</span></h2>
 <div class="skills">
   <b>Backend</b><span>C#, .NET 10/8, .NET Framework 4.8, ASP.NET Core, ASP.NET MVC, Web API, Web Forms, WCF, Razor Pages, PHP</span>
   <b><span class="es">Datos y búsqueda</span><span class="en">Data &amp; search</span></b><span>SQL Server, T-SQL, <span class="es">procedimientos almacenados</span><span class="en">stored procedures</span>, Dapper, Entity Framework, LINQ, ETL, Elasticsearch, MySQL</span>
   <b><span class="es">APIs e integración</span><span class="en">APIs &amp; integration</span></b><span>REST, Swagger/OpenAPI, <span class="es">integración con CRM, mensajería y APIs de terceros</span><span class="en">CRM, messaging and third-party API integration</span></span>
+  <b><span class="es">Diseño y arquitectura</span><span class="en">Design &amp; architecture</span></b><span>SOLID, Clean Code, <span class="es">arquitectura por capas, inyección de dependencias, patrones</span><span class="en">layered architecture, dependency injection, patterns</span> (Repository, Unit of Work, Adapter, Factory, Strategy), Polly</span>
   <b>Frontend</b><span>JavaScript, jQuery, Razor, Kendo UI, HTML, CSS, SCSS/Less, XSLT/XML</span>
   <b>DevOps</b><span>Git, GitHub, Jenkins, Docker, IIS, Windows Server, PowerShell, CI/CD</span>
-  <b><span class="es">Calidad</span><span class="en">Quality</span></b><span>xUnit, <span class="es">pruebas unitarias y de integración</span><span class="en">unit &amp; integration tests</span>, NuGet, Serilog, Scrum, <span class="es">SEO técnico</span><span class="en">technical SEO</span></span>
+  <b><span class="es">Calidad</span><span class="en">Quality</span></b><span>xUnit, <span class="es">pruebas unitarias y de integración</span><span class="en">unit &amp; integration tests</span>, Moq, FluentAssertions, NuGet, Serilog, Scrum, <span class="es">SEO técnico</span><span class="en">technical SEO</span></span>
 </div>
 
 <h2><span class="es">Experiencia profesional</span><span class="en">Professional experience</span></h2>

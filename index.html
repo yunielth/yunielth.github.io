@@ -45,7 +45,7 @@
       { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Ingeniería en Informática" }
     ],
     "knowsLanguage": ["es", "en", "ca"],
-    "knowsAbout": ["C#", ".NET", "ASP.NET Core", "ASP.NET MVC", "Web Forms", "WCF", "SQL Server", "Dapper", "Entity Framework", "Elasticsearch", "ETL", "REST APIs", "CRM integration", "Docker", "Jenkins", "CI/CD", "NuGet", "xUnit", "JavaScript", "Technical SEO", "Software architecture"],
+    "knowsAbout": ["C#", ".NET", "ASP.NET Core", "ASP.NET MVC", "Web Forms", "WCF", "SQL Server", "Dapper", "Entity Framework", "Elasticsearch", "ETL", "REST APIs", "CRM integration", "Docker", "Jenkins", "CI/CD", "NuGet", "xUnit", "JavaScript", "Technical SEO", "Software architecture", "SOLID principles", "Design patterns", "Clean code", "Dependency injection"],
     "sameAs": ["https://www.linkedin.com/in/yunielth", "https://github.com/yunielth"]
   }
   </script>
@@ -117,6 +117,13 @@
         <div><dt><span class="es">Enfoque</span><span class="en">Focus</span></dt><dd><span class="es">Backend, datos e integración</span><span class="en">Backend, data and integration</span></dd></div>
         <div><dt><span class="es">Modernización</span><span class="en">Modernisation</span></dt><dd>.NET Framework → .NET 10</dd></div>
       </dl>
+      <h2 class="h-sub"><span class="es">Cómo trabajo</span><span class="en">How I work</span></h2>
+      <ul class="how">
+        <li><span class="es"><b>Diseño SOLID y código limpio:</b> clases con una responsabilidad clara y dependencias explícitas.</span><span class="en"><b>SOLID design and clean code:</b> classes with a clear responsibility and explicit dependencies.</span></li>
+        <li><span class="es"><b>Capas e interfaces que se pueden probar:</b> Domain, Application e Infrastructure, con inyección de dependencias.</span><span class="en"><b>Testable layers and interfaces:</b> Domain, Application and Infrastructure, with dependency injection.</span></li>
+        <li><span class="es"><b>Pruebas automatizadas y revisión de código:</b> xUnit, Moq y FluentAssertions.</span><span class="en"><b>Automated tests and code review:</b> xUnit, Moq and FluentAssertions.</span></li>
+        <li><span class="es"><b>Patrones con criterio:</b> Repository, Unit of Work, Adapter, Factory o Strategy cuando aportan, sin complicar el diseño de más.</span><span class="en"><b>Patterns with judgement:</b> Repository, Unit of Work, Adapter, Factory or Strategy where they add value, without over-engineering.</span></li>
+      </ul>
     </section>
 
     <!-- CASE STUDIES -->
@@ -142,7 +149,7 @@
           <dt><span class="es">Reto</span><span class="en">Challenge</span></dt>
           <dd><span class="es">Datos repartidos en varias APIs con formatos distintos que había que unificar en un único modelo, sin cortes y con cargas fiables.</span><span class="en">Data spread across several APIs with different formats that had to be unified into a single model, without downtime and with reliable loads.</span></dd>
           <dt><span class="es">Enfoque</span><span class="en">Approach</span></dt>
-          <dd><span class="es">Proceso programado en .NET 10 diseñado desde cero: descarga, staging, adaptación y carga. Cargas completas e incrementales, reintentos con límite de peticiones y errores por registro que no detienen la carga.</span><span class="en">Scheduled .NET 10 process designed from scratch: download, staging, mapping and load. Full and incremental loads, rate-limited retries and per-record errors that never stop the load.</span></dd>
+          <dd><span class="es">Proceso programado en .NET 10 diseñado desde cero, con arquitectura por capas y un adaptador por fuente: descarga, staging, adaptación y carga. Cargas completas e incrementales, reintentos con límite de peticiones y errores por registro que no detienen la carga.</span><span class="en">Scheduled .NET 10 process designed from scratch, with a layered architecture and one adapter per source: download, staging, mapping and load. Full and incremental loads, rate-limited retries and per-record errors that never stop the load.</span></dd>
           <dt><span class="es">Resultado</span><span class="en">Outcome</span></dt>
           <dd><span class="es">Carga diaria automatizada con control de totales, panel web de seguimiento y más de 300 pruebas automatizadas.</span><span class="en">Automated daily load with totals checks, a web monitoring dashboard and 300+ automated tests.</span></dd>
         </dl>
@@ -181,7 +188,7 @@
           <dt><span class="es">Reto</span><span class="en">Challenge</span></dt>
           <dd><span class="es">Una plataforma multisitio grande, con código compartido entre muchas aplicaciones, que debía evolucionar sin detener el negocio.</span><span class="en">A large multi-site platform, with code shared across many applications, that had to evolve without stopping the business.</span></dd>
           <dt><span class="es">Enfoque</span><span class="en">Approach</span></dt>
-          <dd><span class="es">Librerías compartidas por capas distribuidas mediante NuGet y cubiertas con pruebas xUnit; servicios nuevos en .NET actual conviviendo con los existentes; migración progresiva.</span><span class="en">Layered shared libraries distributed via NuGet and covered by xUnit tests; new services on current .NET running alongside existing ones; progressive migration.</span></dd>
+          <dd><span class="es">Librerías compartidas por capas, diseñadas con principios SOLID e inyección de dependencias (interfaces separadas de implementaciones), distribuidas mediante NuGet y cubiertas con pruebas xUnit; servicios nuevos en .NET actual conviviendo con los existentes; migración progresiva.</span><span class="en">Layered shared libraries designed with SOLID principles and dependency injection (interfaces separate from implementations), distributed via NuGet and covered by xUnit tests; new services on current .NET running alongside existing ones; progressive migration.</span></dd>
           <dt><span class="es">Resultado</span><span class="en">Outcome</span></dt>
           <dd><span class="es">Evolución continua sin reescritura total, con código reutilizable y pruebas automatizadas.</span><span class="en">Continuous evolution without a full rewrite, with reusable code and automated tests.</span></dd>
         </dl>
@@ -266,8 +273,9 @@
         <div><dt>Backend</dt><dd>C# · .NET 10 · .NET Framework 4.8 · ASP.NET Core · ASP.NET MVC · Web Forms · Web API · WCF · PHP</dd></div>
         <div><dt><span class="es">Datos y búsqueda</span><span class="en">Data &amp; search</span></dt><dd>SQL Server · T-SQL · Dapper · Entity Framework · LINQ · ETL · Elasticsearch · MySQL</dd></div>
         <div><dt><span class="es">APIs e integración</span><span class="en">APIs &amp; integration</span></dt><dd><span class="es">REST · Swagger/OpenAPI · CRM · mensajería · APIs de terceros</span><span class="en">REST · Swagger/OpenAPI · CRM · messaging · third-party APIs</span></dd></div>
+        <div><dt><span class="es">Diseño y arquitectura</span><span class="en">Design &amp; architecture</span></dt><dd><span class="es">SOLID · Clean Code · arquitectura por capas · inyección de dependencias · patrones (Repository, Unit of Work, Adapter, Factory, Strategy) · Polly</span><span class="en">SOLID · Clean Code · layered architecture · dependency injection · patterns (Repository, Unit of Work, Adapter, Factory, Strategy) · Polly</span></dd></div>
         <div><dt>Frontend</dt><dd>JavaScript · jQuery · Razor · Kendo UI · HTML · CSS · SCSS/Less · XSLT/XML</dd></div>
-        <div><dt><span class="es">Calidad y despliegue</span><span class="en">Quality &amp; delivery</span></dt><dd>Git · Jenkins · Docker · IIS · Windows Server · PowerShell · NuGet · xUnit · Serilog · Scrum</dd></div>
+        <div><dt><span class="es">Calidad y despliegue</span><span class="en">Quality &amp; delivery</span></dt><dd>Git · Jenkins · Docker · IIS · Windows Server · PowerShell · NuGet · xUnit · Moq · FluentAssertions · Serilog · Scrum</dd></div>
         <div><dt><span class="es">IA aplicada</span><span class="en">Applied AI</span></dt><dd><span class="es">Asistentes de IA para desarrollo y revisión de código</span><span class="en">AI assistants for development and code review</span></dd></div>
       </dl>
     </section>
