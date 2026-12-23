@@ -4,20 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Moisés Yunier Tirado Hernández · Senior .NET Developer / Full Stack · Barcelona</title>
-  <meta name="description" content="Moisés Yunier Tirado Hernández, Ingeniero Informático y desarrollador .NET senior en Barcelona con más de 18 años de experiencia. Plataformas web, APIs, integraciones, procesos ETL, SQL Server y CI/CD.">
+  <meta name="description" content="Moisés Yunier Tirado Hernández, Senior .NET Developer e Ingeniero Informático en Barcelona con más de 18 años de experiencia. Plataformas web, APIs REST, integraciones con CRM, procesos ETL, SQL Server, modernización a .NET 10 y CI/CD.">
   <meta name="author" content="Moisés Yunier Tirado Hernández">
   <link rel="canonical" href="https://yunielth.github.io/">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Moisés Yunier Tirado Hernández · Senior .NET Developer / Full Stack">
   <meta property="og:description" content="Ingeniero Informático · 18+ años construyendo plataformas web, APIs y procesos de datos con .NET y SQL Server.">
   <meta property="og:url" content="https://yunielth.github.io/">
+  <meta property="og:image" content="https://yunielth.github.io/foto.jpg">
   <meta property="og:locale" content="es_ES">
   <meta property="og:locale:alternate" content="en_GB">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C0E11'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%23ECEEF1'%3EYT%3Ctspan fill='%232FD1B0'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231D5FD6'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='%23FFFFFF'%3EYT%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    // Theme before first paint: ?theme= in the URL, saved choice, then system preference.
+    document.documentElement.dataset.theme = new URLSearchParams(location.search).get("theme")
+      || localStorage.getItem("theme")
+      || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -27,6 +35,7 @@
     "jobTitle": "Senior .NET Developer",
     "description": "Ingeniero Informático y desarrollador .NET senior con más de 18 años de experiencia en plataformas web, APIs, integraciones, procesos ETL, SQL Server y CI/CD.",
     "url": "https://yunielth.github.io/",
+    "image": "https://yunielth.github.io/foto.jpg",
     "email": "mailto:yunielth@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Cataluña", "addressCountry": "ES" },
     "worksFor": { "@type": "Organization", "name": "Educaweb", "url": "https://www.educaweb.com" },
@@ -43,309 +52,252 @@
 </head>
 <body>
 
-<header class="nav">
-  <nav class="wrap nav-inner">
-    <a href="#inicio" class="logo">YT<span>.</span></a>
-    <div class="nav-links">
-      <a href="#especializacion" class="navl"><span class="es">Especialización</span><span class="en">Expertise</span></a>
-      <a href="#experiencia" class="navl"><span class="es">Experiencia</span><span class="en">Experience</span></a>
-      <a href="#stack" class="navl">Stack</a>
-      <div class="lang">
-        <button type="button" data-set-lang="es">ES</button>
-        <button type="button" data-set-lang="en">EN</button>
-      </div>
-      <a href="#contacto" class="btn primary"><span class="es">Hablemos</span><span class="en">Let's talk</span></a>
+<a href="#resumen" class="skip"><span class="es">Saltar al contenido</span><span class="en">Skip to content</span></a>
+
+<div class="layout">
+
+  <!-- SIDEBAR: identity, navigation and contact, always visible on desktop -->
+  <aside class="side">
+    <img class="avatar" src="foto.jpg" alt="Moisés Yunier Tirado Hernández" width="112" height="112">
+
+    <div>
+      <h1 class="name">Moisés Yunier Tirado Hernández</h1>
+      <p class="role">Senior .NET Developer</p>
+      <p class="meta">
+        <span class="es">Full Stack · Ingeniero Informático<br>18+ años · Barcelona</span>
+        <span class="en">Full Stack · Computer Engineer<br>18+ years · Barcelona, Spain</span>
+      </p>
+      <p class="key-stack">C# · ASP.NET Core · SQL Server · APIs REST · ETL · CI/CD</p>
     </div>
-  </nav>
-</header>
 
-<main>
+    <nav class="side-nav" aria-label="Secciones">
+      <a href="#resumen"><span class="es">Resumen</span><span class="en">Summary</span></a>
+      <a href="#casos"><span class="es">Casos técnicos</span><span class="en">Case studies</span></a>
+      <a href="#trayectoria"><span class="es">Trayectoria</span><span class="en">Experience</span></a>
+      <a href="#stack">Stack</a>
+      <a href="#formacion"><span class="es">Formación</span><span class="en">Education</span></a>
+    </nav>
 
-  <!-- HERO -->
-  <div class="hero-bg">
-    <section id="inicio" class="wrap hero">
-      <div class="hero-text">
-        <p class="label up">
-          <span class="es">// Senior .NET Developer / Full Stack · Ingeniero Informático · Barcelona</span>
-          <span class="en">// Senior .NET Developer / Full Stack · Computer Engineer · Barcelona</span>
-        </p>
-        <h1 class="up d1">
-          <span class="es">Desarrollador <span class="hl">.NET</span> senior especializado en plataformas web, APIs e integración de datos.</span>
-          <span class="en">Senior <span class="hl">.NET</span> developer specialising in web platforms, APIs and data integration.</span>
-        </h1>
-        <p class="typed up d2">
-          <span class="prompt">&gt;</span>
-          <span class="es">construyendo</span><span class="en">building</span>
-          <span class="rot-box" aria-hidden="true">
-            <span class="rot es"><span>aplicaciones web</span><span>APIs REST</span><span>procesos ETL</span><span>integraciones</span><span>pipelines CI/CD</span><span>aplicaciones web</span></span>
-            <span class="rot en"><span>web applications</span><span>REST APIs</span><span>ETL pipelines</span><span>integrations</span><span>CI/CD pipelines</span><span>web applications</span></span>
-          </span>
-          <span class="cursor blink" aria-hidden="true"></span>
-        </p>
-        <p class="intro up d3">
-          <span class="es">Desarrollador .NET senior e Ingeniero Informático, con Máster en Informática Aplicada y más de 18 años desarrollando software en producción. Soy Moisés Yunier Tirado Hernández. Desde 2013 trabajo en todas las capas de una plataforma web con presencia en España, Italia y México: web pública, APIs, integraciones, procesos de datos y despliegue.</span>
-          <span class="en">Senior .NET developer and Computer Engineer, with a Master's in Applied Computing and 18+ years building production software. I'm Moisés Yunier Tirado Hernández. Since 2013 I've worked across every layer of a web platform operating in Spain, Italy and Mexico: public website, APIs, integrations, data pipelines and deployment.</span>
-        </p>
-        <div class="cta-row up d4">
-          <a href="#experiencia" class="btn primary"><span class="es">Ver experiencia</span><span class="en">See experience</span></a>
-          <a href="cv.pdf" download class="btn es">Descargar CV</a>
-          <a href="cv-en.pdf" download class="btn en">Download CV</a>
+    <div class="side-cta">
+      <a href="cv.pdf" download class="btn primary es">Descargar CV (PDF)</a>
+      <a href="cv-en.pdf" download class="btn primary en">Download CV (PDF)</a>
+      <a href="mailto:yunielth@gmail.com" class="btn"><span class="es">Escríbeme</span><span class="en">Email me</span></a>
+    </div>
+
+    <div class="side-foot">
+      <div class="links">
+        <a href="https://www.linkedin.com/in/yunielth" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/yunielth" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <div class="toggles">
+        <div class="seg" role="group" aria-label="Idioma / Language">
+          <button type="button" data-set-lang="es">ES</button>
+          <button type="button" data-set-lang="en">EN</button>
         </div>
+        <button type="button" class="theme-btn" id="themeBtn" aria-label="Cambiar tema claro/oscuro" title="Tema claro / oscuro">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+        </button>
       </div>
+    </div>
+  </aside>
 
-      <div class="photo">
-        <img src="foto.jpg" alt="Moisés Yunier Tirado Hernández" width="440" height="550">
-        <span class="float-chip flt c1" aria-hidden="true">C#</span>
-        <span class="float-chip flt c2" aria-hidden="true">ASP.NET Core</span>
-        <span class="float-chip flt c3" aria-hidden="true">SQL Server</span>
-        <span class="float-chip flt c4" aria-hidden="true">Docker</span>
-      </div>
+  <main class="content">
+
+    <!-- SUMMARY -->
+    <section id="resumen">
+      <p class="kicker"><span class="es">Resumen</span><span class="en">Summary</span></p>
+      <p class="lead">
+        <span class="es">Diseño, desarrollo y modernizo <strong>plataformas web, APIs y procesos de datos con .NET</strong>, en producción desde 2008.</span>
+        <span class="en">I design, build and modernise <strong>web platforms, APIs and data pipelines with .NET</strong>, in production since 2008.</span>
+      </p>
+      <p class="es">Soy Ingeniero Informático, con Máster en Informática Aplicada. Desde 2013 trabajo en Educaweb en todas las capas de una plataforma web de formación con presencia en España, Italia y México: web pública multisitio, APIs REST, integraciones con CRM, procesos ETL, búsqueda, integración continua y despliegue. Uso asistentes de IA en el desarrollo, siempre con revisión técnica y pruebas.</p>
+      <p class="en">I'm a Computer Engineer with a Master's in Applied Computing. Since 2013 I've worked at Educaweb across every layer of an education web platform operating in Spain, Italy and Mexico: multi-site public website, REST APIs, CRM integrations, ETL processes, search, continuous integration and deployment. I use AI assistants in development, always backed by technical review and tests.</p>
+      <dl class="facts">
+        <div><dt><span class="es">Experiencia</span><span class="en">Experience</span></dt><dd><span class="es">18+ años en producción</span><span class="en">18+ years in production</span></dd></div>
+        <div><dt><span class="es">Enfoque</span><span class="en">Focus</span></dt><dd><span class="es">Backend, datos e integración</span><span class="en">Backend, data and integration</span></dd></div>
+        <div><dt><span class="es">Modernización</span><span class="en">Modernisation</span></dt><dd>.NET Framework → .NET 10</dd></div>
+      </dl>
     </section>
-  </div>
 
-  <!-- STATS -->
-  <section class="stats">
-    <div class="wrap stats-inner">
-      <div><p class="stat-big"><span class="es">18+ años</span><span class="en">18+ years</span></p><p class="stat-small"><span class="es">desarrollando software en producción</span><span class="en">building software in production</span></p></div>
-      <div><p class="stat-big"><span class="es">Ing. Informático</span><span class="en">Computer Engineer</span></p><p class="stat-small"><span class="es">y Máster en Informática Aplicada</span><span class="en">with a Master's in Applied Computing</span></p></div>
-      <div><p class="stat-big">Full stack</p><p class="stat-small"><span class="es">web, APIs, datos y despliegue</span><span class="en">web, APIs, data and deployment</span></p></div>
-      <div><p class="stat-big"><span class="es">Modernización</span><span class="en">Modernisation</span></p><p class="stat-small"><span class="es">de .NET Framework a .NET 10</span><span class="en">from .NET Framework to .NET 10</span></p></div>
-    </div>
-  </section>
+    <!-- CASE STUDIES -->
+    <section id="casos">
+      <p class="kicker"><span class="es">Casos técnicos</span><span class="en">Case studies</span></p>
+      <h2><span class="es">Problemas que resuelvo</span><span class="en">Problems I solve</span></h2>
+      <p class="note">
+        <span class="es">Por confidencialidad no nombro proyectos ni clientes: describo el problema, el enfoque y el resultado. Puedo entrar en detalle en una entrevista.</span>
+        <span class="en">For confidentiality I don't name projects or clients: I describe the problem, the approach and the outcome. Happy to go into detail in an interview.</span>
+      </p>
 
-  <!-- TECH MARQUEE -->
-  <section class="marquee" aria-label="Tecnologías">
-    <div class="mq">
-      <div class="mq-group">
-        <span>C#</span><span>.NET 10</span><span>ASP.NET Core</span><span>ASP.NET MVC</span><span>Web API</span><span>WCF</span>
-        <span>SQL Server</span><span>Dapper</span><span>Entity Framework</span><span>Elasticsearch</span><span>Docker</span>
-        <span>Jenkins</span><span>NuGet</span><span>xUnit</span><span>JavaScript</span><span>Git</span>
-      </div>
-    </div>
-  </section>
+      <article class="case">
+        <p class="case-tag"><span class="es">Datos · ETL</span><span class="en">Data · ETL</span></p>
+        <h3><span class="es">Integración de datos de varias fuentes en SQL Server</span><span class="en">Integrating data from multiple sources into SQL Server</span></h3>
+        <ol class="flow" aria-label="Flujo">
+          <li><span class="es">APIs de origen</span><span class="en">Source APIs</span></li>
+          <li>Staging</li>
+          <li><span class="es">Modelo común</span><span class="en">Common model</span></li>
+          <li>SQL Server</li>
+          <li><span class="es">Panel de seguimiento</span><span class="en">Monitoring</span></li>
+        </ol>
+        <dl class="case-body">
+          <dt><span class="es">Reto</span><span class="en">Challenge</span></dt>
+          <dd><span class="es">Datos repartidos en varias APIs con formatos distintos que había que unificar en un único modelo, sin cortes y con cargas fiables.</span><span class="en">Data spread across several APIs with different formats that had to be unified into a single model, without downtime and with reliable loads.</span></dd>
+          <dt><span class="es">Enfoque</span><span class="en">Approach</span></dt>
+          <dd><span class="es">Proceso programado en .NET 10 diseñado desde cero: descarga, staging, adaptación y carga. Cargas completas e incrementales, reintentos con límite de peticiones y errores por registro que no detienen la carga.</span><span class="en">Scheduled .NET 10 process designed from scratch: download, staging, mapping and load. Full and incremental loads, rate-limited retries and per-record errors that never stop the load.</span></dd>
+          <dt><span class="es">Resultado</span><span class="en">Outcome</span></dt>
+          <dd><span class="es">Carga diaria automatizada con control de totales, panel web de seguimiento y más de 300 pruebas automatizadas.</span><span class="en">Automated daily load with totals checks, a web monitoring dashboard and 300+ automated tests.</span></dd>
+        </dl>
+        <p class="tech">.NET 10 · Dapper · SQL Server · Razor Pages · xUnit · Serilog</p>
+      </article>
 
-  <!-- 01 ESPECIALIZACION -->
-  <section id="especializacion" class="wrap sec">
-    <div class="sec-head">
-      <p class="label"><span class="es">01 / Especialización</span><span class="en">01 / Expertise</span></p>
-      <h2 class="h2"><span class="es">Áreas de especialización</span><span class="en">Areas of expertise</span></h2>
-    </div>
-    <div class="cards">
-      <div class="card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 6.5h.01M10 6.5h.01"/></svg>
-        <h3><span class="es">Plataformas web y SEO técnico</span><span class="en">Web platforms and technical SEO</span></h3>
-        <p class="es">Aplicaciones web multisitio con ASP.NET MVC, Web Forms y Razor, con SEO técnico: URLs, metadatos, breadcrumbs, sitemaps y datos estructurados.</p>
-        <p class="en">Multi-site web applications with ASP.NET MVC, Web Forms and Razor, with technical SEO: URLs, metadata, breadcrumbs, sitemaps and structured data.</p>
-      </div>
-      <div class="card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6"/><path d="M16 6l6 6-6 6"/></svg>
-        <h3><span class="es">APIs e integraciones</span><span class="en">APIs and integrations</span></h3>
-        <p class="es">Diseño de APIs REST en ASP.NET Core documentadas con Swagger e integración con CRM, plataformas de mensajería y APIs de terceros.</p>
-        <p class="en">REST API design in ASP.NET Core documented with Swagger, and integration with CRMs, messaging platforms and third-party APIs.</p>
-      </div>
-      <div class="card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
-        <h3><span class="es">Datos, ETL y búsqueda</span><span class="en">Data, ETL and search</span></h3>
-        <p class="es">Modelado y optimización en SQL Server, procesos ETL que unifican varias fuentes con staging y cargas incrementales, y búsqueda con Elasticsearch.</p>
-        <p class="en">SQL Server modelling and tuning, ETL processes that unify multiple sources with staging and incremental loads, and search with Elasticsearch.</p>
-      </div>
-      <div class="card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-        <h3><span class="es">Procesos batch y automatización</span><span class="en">Batch processes and automation</span></h3>
-        <p class="es">Tareas programadas de sincronización e importación de datos, con reintentos, control de totales, registro de errores y monitorización.</p>
-        <p class="en">Scheduled sync and data-import jobs, with retries, totals checks, error logging and monitoring.</p>
-      </div>
-      <div class="card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l6-6-6-6"/><path d="M12 19h8"/></svg>
-        <h3><span class="es">DevOps e integración continua</span><span class="en">DevOps and continuous integration</span></h3>
-        <p class="es">Jenkins en Docker configurado como código, pipelines de construcción y despliegue con contenedores, IIS y Windows Server.</p>
-        <p class="en">Jenkins on Docker configured as code, container-based build and deploy pipelines, IIS and Windows Server.</p>
-      </div>
-      <div class="card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
-        <h3><span class="es">Modernización y arquitectura</span><span class="en">Modernisation and architecture</span></h3>
-        <p class="es">Evolución de sistemas heredados a .NET actual, librerías compartidas por capas vía NuGet, pruebas automatizadas y documentación técnica.</p>
-        <p class="en">Evolving legacy systems to current .NET, layered shared libraries via NuGet, automated tests and technical documentation.</p>
-      </div>
-    </div>
-  </section>
+      <article class="case">
+        <p class="case-tag"><span class="es">APIs · Integración</span><span class="en">APIs · Integration</span></p>
+        <h3><span class="es">APIs REST e integraciones con CRM</span><span class="en">REST APIs and CRM integrations</span></h3>
+        <ol class="flow" aria-label="Flujo">
+          <li><span class="es">Web y formularios</span><span class="en">Web and forms</span></li>
+          <li>API REST</li>
+          <li>SQL Server · Elasticsearch</li>
+          <li><span class="es">CRM de clientes · Mensajería</span><span class="en">Customer CRMs · Messaging</span></li>
+        </ol>
+        <dl class="case-body">
+          <dt><span class="es">Reto</span><span class="en">Challenge</span></dt>
+          <dd><span class="es">Captar leads y servir búsqueda y catálogo a varios sitios, y entregar cada lead en el CRM de cada cliente o por mensajería instantánea.</span><span class="en">Capture leads and serve search and catalogue to several sites, and deliver each lead to each customer's CRM or through instant messaging.</span></dd>
+          <dt><span class="es">Enfoque</span><span class="en">Approach</span></dt>
+          <dd><span class="es">APIs REST en ASP.NET Core para leads, búsqueda, datos maestros y catálogo, documentadas con Swagger; conectores por CRM y procesos programados de sincronización; búsqueda indexada en Elasticsearch desde SQL Server.</span><span class="en">ASP.NET Core REST APIs for leads, search, master data and catalogue, documented with Swagger; per-CRM connectors and scheduled sync jobs; search indexed in Elasticsearch from SQL Server.</span></dd>
+          <dt><span class="es">Resultado</span><span class="en">Outcome</span></dt>
+          <dd><span class="es">Servicios compartidos por todos los sitios y leads entregados automáticamente en el sistema de cada cliente.</span><span class="en">Services shared by every site and leads delivered automatically into each customer's system.</span></dd>
+        </dl>
+        <p class="tech">ASP.NET Core · Web API · Swagger · SQL Server · Elasticsearch · Dapper</p>
+      </article>
 
-  <!-- 02 EXPERIENCIA -->
-  <section id="experiencia" class="band">
-    <div class="wrap sec">
-      <div class="sec-head">
-        <p class="label"><span class="es">02 / Experiencia</span><span class="en">02 / Experience</span></p>
-        <h2 class="h2"><span class="es">Experiencia profesional</span><span class="en">Professional experience</span></h2>
-      </div>
-      <div class="jobs">
+      <article class="case">
+        <p class="case-tag"><span class="es">Arquitectura · Modernización</span><span class="en">Architecture · Modernisation</span></p>
+        <h3><span class="es">Modernización de .NET Framework a .NET 10</span><span class="en">Modernising from .NET Framework to .NET 10</span></h3>
+        <ol class="flow" aria-label="Flujo">
+          <li>.NET Framework 4.8 · Web Forms · MVC · WCF</li>
+          <li><span class="es">Librerías por capas (NuGet)</span><span class="en">Layered libraries (NuGet)</span></li>
+          <li>.NET 10 · ASP.NET Core</li>
+        </ol>
+        <dl class="case-body">
+          <dt><span class="es">Reto</span><span class="en">Challenge</span></dt>
+          <dd><span class="es">Una plataforma multisitio grande, con código compartido entre muchas aplicaciones, que debía evolucionar sin detener el negocio.</span><span class="en">A large multi-site platform, with code shared across many applications, that had to evolve without stopping the business.</span></dd>
+          <dt><span class="es">Enfoque</span><span class="en">Approach</span></dt>
+          <dd><span class="es">Librerías compartidas por capas distribuidas mediante NuGet y cubiertas con pruebas xUnit; servicios nuevos en .NET actual conviviendo con los existentes; migración progresiva.</span><span class="en">Layered shared libraries distributed via NuGet and covered by xUnit tests; new services on current .NET running alongside existing ones; progressive migration.</span></dd>
+          <dt><span class="es">Resultado</span><span class="en">Outcome</span></dt>
+          <dd><span class="es">Evolución continua sin reescritura total, con código reutilizable y pruebas automatizadas.</span><span class="en">Continuous evolution without a full rewrite, with reusable code and automated tests.</span></dd>
+        </dl>
+        <p class="tech">C# · .NET 10 · .NET Framework · NuGet · xUnit · Entity Framework · Dapper</p>
+      </article>
 
-        <div class="job">
-          <div class="job-when">
-            <p><span class="dot ring"></span><span class="es">jun 2013 — actualidad</span><span class="en">Jun 2013 — present</span></p>
-            <small>Barcelona</small>
-          </div>
-          <div class="job-what">
-            <h3><span class="es">Senior .NET Developer</span><span class="en">Senior .NET Developer</span> · <span class="co">Educaweb</span></h3>
-            <p class="es">Desarrollo y evolución de una plataforma web de formación y orientación con presencia en España, Italia y México: web pública, APIs, integraciones, procesos de datos y despliegue.</p>
-            <p class="en">Development and evolution of an education and career-guidance web platform operating in Spain, Italy and Mexico: public website, APIs, integrations, data pipelines and deployment.</p>
-            <ul class="es">
-              <li>Plataforma web pública multisitio en ASP.NET Web Forms, MVC y WCF, con SEO técnico.</li>
-              <li>Diseño y evolución de APIs REST en ASP.NET Core para captación de leads, búsqueda, datos maestros y catálogo.</li>
-              <li>Integraciones con CRM de clientes y canal de leads por mensajería instantánea.</li>
-              <li>Procesos ETL en .NET 10 que unifican datos de varias fuentes en SQL Server, con staging, cargas incrementales, control de errores y panel de seguimiento.</li>
-              <li>Búsqueda con Elasticsearch: indexación y sincronización desde SQL Server.</li>
-              <li>Integración continua con Jenkins en Docker y despliegue de aplicaciones en contenedores.</li>
-              <li>Librerías compartidas por capas distribuidas mediante NuGet, con pruebas xUnit, y modernización de .NET Framework a .NET 10.</li>
-            </ul>
-            <ul class="en">
-              <li>Multi-site public web platform in ASP.NET Web Forms, MVC and WCF, with technical SEO.</li>
-              <li>Designed and evolved ASP.NET Core REST APIs for lead capture, search, master data and catalogue.</li>
-              <li>Integrations with customers' CRMs and an instant-messaging lead channel.</li>
-              <li>.NET 10 ETL processes that unify data from multiple sources into SQL Server, with staging, incremental loads, error handling and a monitoring dashboard.</li>
-              <li>Search with Elasticsearch: indexing and sync from SQL Server.</li>
-              <li>Continuous integration with Jenkins on Docker and container-based application deployment.</li>
-              <li>Layered shared libraries distributed via NuGet, tested with xUnit, and modernisation from .NET Framework to .NET 10.</li>
-            </ul>
-          </div>
-        </div>
+      <article class="case">
+        <p class="case-tag">DevOps · CI/CD</p>
+        <h3><span class="es">Integración continua y despliegue</span><span class="en">Continuous integration and deployment</span></h3>
+        <ol class="flow" aria-label="Flujo">
+          <li>Git</li>
+          <li><span class="es">Jenkins en Docker</span><span class="en">Jenkins on Docker</span></li>
+          <li><span class="es">Build y pruebas</span><span class="en">Build and tests</span></li>
+          <li><span class="es">Despliegue · Docker / IIS</span><span class="en">Deploy · Docker / IIS</span></li>
+        </ol>
+        <dl class="case-body">
+          <dt><span class="es">Reto</span><span class="en">Challenge</span></dt>
+          <dd><span class="es">Automatizar la construcción, las pruebas y el despliegue de aplicaciones .NET de forma repetible.</span><span class="en">Automate building, testing and deploying .NET applications in a repeatable way.</span></dd>
+          <dt><span class="es">Enfoque</span><span class="en">Approach</span></dt>
+          <dd><span class="es">Puesta en marcha de Jenkins en Docker con la configuración como código, pipelines por aplicación y despliegue en contenedores e IIS.</span><span class="en">Set up Jenkins on Docker with configuration as code, per-application pipelines and deployment to containers and IIS.</span></dd>
+          <dt><span class="es">Resultado</span><span class="en">Outcome</span></dt>
+          <dd><span class="es">Construcciones repetibles y configuración versionada en Git.</span><span class="en">Repeatable builds and configuration versioned in Git.</span></dd>
+        </dl>
+        <p class="tech">Jenkins · Docker · IIS · Windows Server · PowerShell · Git</p>
+      </article>
+    </section>
 
-        <div class="job">
-          <div class="job-when">
-            <p><span class="es">feb 2013 — jun 2013</span><span class="en">Feb 2013 — Jun 2013</span></p>
-            <small>Barcelona</small>
-          </div>
-          <div class="job-what">
-            <h3><span class="es">Desarrollador de Aplicaciones Web .NET</span><span class="en">.NET Web Application Developer</span> · <span class="co">Trentia Consulting</span></h3>
-            <p class="es">Desarrollo de aplicaciones web para clientes en una consultora tecnológica.</p>
-            <p class="en">Client web application development at a technology consultancy.</p>
-            <ul class="es">
-              <li>Aplicaciones en ASP.NET Web Forms y MVC con C#, Entity Framework y LINQ.</li>
-              <li>Bases de datos MySQL y SQL Azure.</li>
-              <li>Interfaces con controles Telerik ASP.NET AJAX, informes, jQuery y JavaScript.</li>
-              <li>Desarrollo web en PHP.</li>
-            </ul>
-            <ul class="en">
-              <li>ASP.NET Web Forms and MVC applications with C#, Entity Framework and LINQ.</li>
-              <li>MySQL and SQL Azure databases.</li>
-              <li>UIs with Telerik ASP.NET AJAX controls, reporting, jQuery and JavaScript.</li>
-              <li>PHP web development.</li>
-            </ul>
-          </div>
-        </div>
+    <!-- EXPERIENCE -->
+    <section id="trayectoria">
+      <p class="kicker"><span class="es">Trayectoria</span><span class="en">Experience</span></p>
+      <h2><span class="es">Experiencia profesional</span><span class="en">Professional experience</span></h2>
+      <ol class="tl">
 
-        <div class="job">
-          <div class="job-when">
-            <p><span class="es">feb 2008 — ene 2013</span><span class="en">Feb 2008 — Jan 2013</span></p>
-            <small>La Habana, Cuba</small>
-          </div>
-          <div class="job-what">
-            <h3><span class="es">Desarrollador de Software / Analista de Sistemas</span><span class="en">Software Developer / Systems Analyst</span> · <span class="co">ISPJAE — CENPALAB</span></h3>
-            <p class="es">Sistemas de información para el Centro Nacional para la Producción de Animales de Laboratorio, en colaboración con la universidad.</p>
-            <p class="en">Information systems for the National Centre for the Production of Laboratory Animals, in partnership with the university.</p>
-            <ul class="es">
-              <li>Análisis de requisitos y modelado de datos.</li>
-              <li>Diseño, desarrollo e implantación de aplicaciones.</li>
-              <li>Soporte y evolución de los sistemas en producción.</li>
-              <li>Stack: C# · Java.</li>
-            </ul>
-            <ul class="en">
-              <li>Requirements analysis and data modelling.</li>
-              <li>Application design, development and roll-out.</li>
-              <li>Support and evolution of production systems.</li>
-              <li>Stack: C# · Java.</li>
-            </ul>
-          </div>
-        </div>
+        <li class="tl-item">
+          <p class="when"><span class="es">jun 2013 – actualidad · Barcelona</span><span class="en">Jun 2013 – present · Barcelona</span></p>
+          <h3>Senior .NET Developer <span class="co">· Educaweb</span></h3>
+          <p class="es">Plataforma web de formación y orientación con presencia en España, Italia y México.</p>
+          <p class="en">Education and career-guidance web platform operating in Spain, Italy and Mexico.</p>
+          <ul class="es">
+            <li>Plataforma web pública multisitio en ASP.NET Web Forms, MVC y WCF, con SEO técnico (URLs, metadatos, breadcrumbs y datos estructurados).</li>
+            <li>APIs REST en ASP.NET Core para captación de leads, búsqueda, datos maestros y catálogo.</li>
+            <li>Integraciones con CRM de clientes y canal de leads por mensajería instantánea.</li>
+            <li>Procesos ETL en .NET 10 que unifican datos de varias fuentes en SQL Server.</li>
+            <li>Búsqueda con Elasticsearch, integración continua con Jenkins en Docker y librerías compartidas vía NuGet.</li>
+            <li>Modelado y optimización de SQL Server: procedimientos almacenados, funciones y procesos batch. Equipo Scrum.</li>
+          </ul>
+          <ul class="en">
+            <li>Multi-site public web platform in ASP.NET Web Forms, MVC and WCF, with technical SEO (URLs, metadata, breadcrumbs and structured data).</li>
+            <li>ASP.NET Core REST APIs for lead capture, search, master data and catalogue.</li>
+            <li>Integrations with customers' CRMs and an instant-messaging lead channel.</li>
+            <li>.NET 10 ETL processes that unify data from multiple sources into SQL Server.</li>
+            <li>Elasticsearch search, continuous integration with Jenkins on Docker and shared libraries via NuGet.</li>
+            <li>SQL Server design and tuning: stored procedures, functions and batch processes. Scrum team.</li>
+          </ul>
+          <p class="tech">C# · .NET 10 · .NET Framework · ASP.NET Core · MVC · Web Forms · WCF · SQL Server · Dapper · Entity Framework · Elasticsearch · JavaScript · Docker · Jenkins · Git</p>
+        </li>
 
-      </div>
-    </div>
-  </section>
+        <li class="tl-item">
+          <p class="when"><span class="es">feb 2013 – jun 2013 · Barcelona</span><span class="en">Feb 2013 – Jun 2013 · Barcelona</span></p>
+          <h3><span class="es">Desarrollador de Aplicaciones Web .NET</span><span class="en">.NET Web Application Developer</span> <span class="co">· Trentia Consulting</span></h3>
+          <p class="es">Aplicaciones web para clientes en ASP.NET Web Forms, MVC y PHP, con C#, Entity Framework y LINQ; bases de datos MySQL y SQL Azure; interfaces con Telerik ASP.NET AJAX, jQuery y JavaScript.</p>
+          <p class="en">Client web applications in ASP.NET Web Forms, MVC and PHP, with C#, Entity Framework and LINQ; MySQL and SQL Azure databases; UIs with Telerik ASP.NET AJAX, jQuery and JavaScript.</p>
+          <p class="tech">C# · ASP.NET Web Forms · ASP.NET MVC · Entity Framework · LINQ · SQL Azure · MySQL · PHP · jQuery</p>
+        </li>
 
-  <!-- 03 PROYECTO RECIENTE -->
-  <section class="wrap sec">
-    <div class="pcard">
-      <div class="pcard-text">
-        <p class="label"><span class="es">03 / Proyecto reciente</span><span class="en">03 / Recent project</span></p>
-        <h2><span class="es">Plataforma de integración de datos en .NET 10</span><span class="en">Data integration platform on .NET 10</span></h2>
-        <p class="es">Diseño y desarrollo desde cero de un proceso programado que descarga datos de varias APIs, los adapta a un modelo común y los carga en SQL Server.</p>
-        <p class="en">Designed and built from scratch a scheduled process that downloads data from several APIs, maps it to a common model and loads it into SQL Server.</p>
-        <ul class="es">
-          <li>Staging, cargas completas e incrementales y control de totales.</li>
-          <li>Reintentos con límite de peticiones y errores por registro sin detener la carga.</li>
-          <li>Panel web de seguimiento y más de 300 pruebas automatizadas.</li>
-        </ul>
-        <ul class="en">
-          <li>Staging, full and incremental loads, and totals checks.</li>
-          <li>Rate-limited retries and per-record errors that never stop the load.</li>
-          <li>Web monitoring dashboard and 300+ automated tests.</li>
-        </ul>
-        <div class="tags"><span>.NET 10</span><span>Dapper</span><span>SQL Server</span><span>Razor Pages</span><span>xUnit</span><span>Serilog</span></div>
-      </div>
-      <div class="pcard-side">
-        <div class="term" role="img" aria-label="Terminal: pruebas y ejecución del proceso de carga">
-          <div class="term-bar"><i></i><i></i><i></i><span>sync.ps1</span></div>
-          <div class="term-body">
-            <div class="up" style="animation-delay:.4s"><span class="p">$</span> dotnet test</div>
-            <div class="up ok" style="animation-delay:1.1s">&#160;&#160;✓ 307 tests passed</div>
-            <div class="up" style="animation-delay:1.8s"><span class="p">$</span> dotnet run -- --Run:Mode=Full</div>
-            <div class="up dim" style="animation-delay:2.5s">&#160;&#160;download → staging → adapt → load</div>
-            <div class="up ok" style="animation-delay:3.2s">&#160;&#160;✓ totals within 1%</div>
-            <div class="up" style="animation-delay:3.9s"><span class="p">$</span> <span class="cursor blink" style="width:8px;height:1.05em;vertical-align:middle"></span></div>
-          </div>
-        </div>
-        <p class="es">Por confidencialidad no puedo mostrar proyectos concretos. Puedo detallar los retos técnicos y las soluciones en una entrevista.</p>
-        <p class="en">For confidentiality reasons I can't show specific projects. Happy to walk through the technical challenges and solutions in an interview.</p>
-        <div><a href="#contacto" class="btn primary"><span class="es">Hablemos</span><span class="en">Let's talk</span></a></div>
-      </div>
-    </div>
-  </section>
+        <li class="tl-item">
+          <p class="when"><span class="es">feb 2008 – ene 2013 · La Habana, Cuba</span><span class="en">Feb 2008 – Jan 2013 · Havana, Cuba</span></p>
+          <h3><span class="es">Desarrollador de Software / Analista de Sistemas</span><span class="en">Software Developer / Systems Analyst</span> <span class="co">· ISPJAE — CENPALAB</span></h3>
+          <p class="es">Análisis, diseño, desarrollo e implantación de sistemas de información para el Centro Nacional para la Producción de Animales de Laboratorio, en colaboración con la universidad: requisitos, modelado de datos, soporte y evolución en producción.</p>
+          <p class="en">Analysis, design, development and roll-out of information systems for the National Centre for the Production of Laboratory Animals, in partnership with the university: requirements, data modelling, support and evolution in production.</p>
+          <p class="tech">C# · Java</p>
+        </li>
 
-  <!-- 04 STACK + 05 FORMACION -->
-  <section id="stack" class="wrap stack-edu">
-    <div class="stack-col">
-      <p class="label">04 / Stack</p>
-      <div class="stack-rows">
-        <div class="stack-row"><b>Backend</b><span class="chip">C#</span><span class="chip">.NET 10 / .NET Framework 4.8</span><span class="chip">ASP.NET Core</span><span class="chip">ASP.NET MVC</span><span class="chip">Web Forms</span><span class="chip">Web API</span><span class="chip">WCF</span><span class="chip">PHP</span></div>
-        <div class="stack-row"><b><span class="es">Datos y búsqueda</span><span class="en">Data &amp; search</span></b><span class="chip">SQL Server</span><span class="chip">T-SQL</span><span class="chip">Dapper</span><span class="chip">Entity Framework</span><span class="chip">LINQ</span><span class="chip">Elasticsearch</span><span class="chip">MySQL</span></div>
-        <div class="stack-row"><b>Frontend</b><span class="chip">JavaScript</span><span class="chip">jQuery</span><span class="chip">Razor</span><span class="chip">Kendo UI</span><span class="chip">XSLT / XML</span><span class="chip">SCSS / Less</span></div>
-        <div class="stack-row"><b><span class="es">Calidad y despliegue</span><span class="en">Quality &amp; delivery</span></b><span class="chip">Git</span><span class="chip">Jenkins</span><span class="chip">Docker</span><span class="chip">IIS</span><span class="chip">NuGet</span><span class="chip">xUnit</span><span class="chip">Serilog</span><span class="chip">Swagger</span></div>
-        <div class="stack-row"><b><span class="es">IA aplicada</span><span class="en">Applied AI</span></b><span class="chip"><span class="es">Asistentes de IA para desarrollo y revisión de código</span><span class="en">AI assistants for development and code review</span></span></div>
-      </div>
-    </div>
-    <div class="edu-col">
-      <p class="label"><span class="es">05 / Formación</span><span class="en">05 / Education</span></p>
-      <div class="edu">
-        <div><p class="t"><span class="es">Máster en Informática Aplicada</span><span class="en">Master's in Applied Computing</span></p><p class="s">CUJAE · 2006 – 2008</p></div>
-        <div><p class="t"><span class="es">Postgrado en Informática Aplicada</span><span class="en">Postgraduate diploma in Applied Computing</span></p><p class="s">CUJAE · 2006 – 2007</p></div>
-        <div><p class="t"><span class="es">Ingeniería en Informática (Ingeniería de Software)</span><span class="en">Computer Engineering (Software Engineering)</span></p><p class="s">CUJAE · 2001 – 2006</p></div>
-        <div><p class="t"><span class="es">Business Intelligence y Big Data</span><span class="en">Business Intelligence and Big Data</span></p><p class="s">UOC</p></div>
-        <div><p class="t"><span class="es">Idiomas</span><span class="en">Languages</span></p><p class="s"><span class="es">Español (nativo) · Inglés (profesional) · Catalán (básico)</span><span class="en">Spanish (native) · English (full professional) · Catalan (basic)</span></p></div>
-      </div>
-    </div>
-  </section>
+      </ol>
+    </section>
 
-  <!-- 06 CONTACTO -->
-  <section id="contacto" class="contact">
-    <div class="wrap contact-inner">
-      <p class="label"><span class="es">06 / Contacto</span><span class="en">06 / Contact</span></p>
+    <!-- STACK -->
+    <section id="stack">
+      <p class="kicker">Stack</p>
+      <h2><span class="es">Tecnologías</span><span class="en">Technologies</span></h2>
+      <dl class="rows">
+        <div><dt>Backend</dt><dd>C# · .NET 10 · .NET Framework 4.8 · ASP.NET Core · ASP.NET MVC · Web Forms · Web API · WCF · PHP</dd></div>
+        <div><dt><span class="es">Datos y búsqueda</span><span class="en">Data &amp; search</span></dt><dd>SQL Server · T-SQL · Dapper · Entity Framework · LINQ · ETL · Elasticsearch · MySQL</dd></div>
+        <div><dt><span class="es">APIs e integración</span><span class="en">APIs &amp; integration</span></dt><dd><span class="es">REST · Swagger/OpenAPI · CRM · mensajería · APIs de terceros</span><span class="en">REST · Swagger/OpenAPI · CRM · messaging · third-party APIs</span></dd></div>
+        <div><dt>Frontend</dt><dd>JavaScript · jQuery · Razor · Kendo UI · HTML · CSS · SCSS/Less · XSLT/XML</dd></div>
+        <div><dt><span class="es">Calidad y despliegue</span><span class="en">Quality &amp; delivery</span></dt><dd>Git · Jenkins · Docker · IIS · Windows Server · PowerShell · NuGet · xUnit · Serilog · Scrum</dd></div>
+        <div><dt><span class="es">IA aplicada</span><span class="en">Applied AI</span></dt><dd><span class="es">Asistentes de IA para desarrollo y revisión de código</span><span class="en">AI assistants for development and code review</span></dd></div>
+      </dl>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="formacion">
+      <p class="kicker"><span class="es">Formación</span><span class="en">Education</span></p>
+      <h2><span class="es">Formación e idiomas</span><span class="en">Education and languages</span></h2>
+      <dl class="rows">
+        <div><dt>2006 – 2008</dt><dd><span class="es">Máster en Informática Aplicada</span><span class="en">Master's in Applied Computing</span> · CUJAE</dd></div>
+        <div><dt>2006 – 2007</dt><dd><span class="es">Postgrado en Informática Aplicada</span><span class="en">Postgraduate diploma in Applied Computing</span> · CUJAE</dd></div>
+        <div><dt>2001 – 2006</dt><dd><span class="es">Ingeniería en Informática (Ingeniería de Software)</span><span class="en">Computer Engineering (Software Engineering)</span> · CUJAE</dd></div>
+        <div><dt><span class="es">Curso</span><span class="en">Course</span></dt><dd><span class="es">Introducción al Business Intelligence y al Big Data</span><span class="en">Introduction to Business Intelligence and Big Data</span> · UOC</dd></div>
+        <div><dt><span class="es">Idiomas</span><span class="en">Languages</span></dt><dd><span class="es">Español (nativo) · Inglés (profesional) · Catalán (básico)</span><span class="en">Spanish (native) · English (full professional) · Catalan (basic)</span></dd></div>
+      </dl>
+    </section>
+
+    <!-- CLOSING CONTACT -->
+    <section class="end">
       <h2><span class="es">¿Buscas un desarrollador .NET senior para tu equipo?</span><span class="en">Looking for a senior .NET developer for your team?</span></h2>
-      <p class="muted"><span class="es">Estaré encantado de conocer vuestro proyecto y valorar cómo puedo aportar.</span><span class="en">I'd be glad to hear about your project and how I can contribute.</span></p>
-      <div class="cta-row">
-        <a href="mailto:yunielth@gmail.com" class="btn primary ring"><span class="es">Escríbeme</span><span class="en">Email me</span></a>
-        <a href="https://www.linkedin.com/in/yunielth" target="_blank" rel="noopener" class="btn">LinkedIn</a>
-        <a href="https://github.com/yunielth" target="_blank" rel="noopener" class="btn">GitHub</a>
-      </div>
-    </div>
-  </section>
+      <p><span class="es">Estaré encantado de conocer vuestro proyecto y valorar cómo puedo aportar.</span><span class="en">I'd be glad to hear about your project and how I can contribute.</span></p>
+      <p><a href="mailto:yunielth@gmail.com" class="btn primary">yunielth@gmail.com</a></p>
+    </section>
 
-</main>
+    <footer class="footer">
+      © 2026 Moisés Yunier Tirado Hernández · Barcelona · Senior .NET Developer
+    </footer>
 
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <span>© 2026 Moisés Yunier Tirado Hernández</span>
-    <span>Barcelona · Senior .NET Developer</span>
-  </div>
-</footer>
+  </main>
+</div>
 
 <script src="main.js"></script>
 </body>
